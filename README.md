@@ -466,3 +466,22 @@ Vector Database: Qdrant
 Embedding Model: all-MiniLM-L6-v2
 Evaluation Queries: 20
 Task 2 Tests: 6 passed
+## Submission Checklist
+
+- [x] Architecture diagram documented
+- [x] Installation and setup instructions added
+- [x] Document indexing instructions included
+- [x] API examples documented
+- [x] Retrieval evaluation results included
+- [x] Limitations explained
+- [x] Five-minute demo plan prepared
+- [ ] Pull Request reviewed and merged
+- [ ] Demo presented to trainer
+
+## Demo Highlights
+
+1. Upload and index a new TXT document.
+2. Search for information in the uploaded document.
+3. Demonstrate top-k and similarity filters.
+4. Show the retrieval evaluation comparison table.
+5. Explain retrieval quality and document update workflow.
