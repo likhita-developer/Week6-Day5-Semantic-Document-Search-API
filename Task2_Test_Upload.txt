@@ -1,0 +1,1 @@
+﻿Week 6 Day 5 Task 2 test document. This document checks PDF, Word and TXT upload and indexing.

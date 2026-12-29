@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+qdrant-client
+sentence-transformers
+pydantic
+python-dotenv
+httpx
+pytest
+python-multipart
+pymupdf
+python-docx
+tiktoken
+numpy
+Pillow
+pytesseract

@@ -1,0 +1,102 @@
+[
+  {
+    "query": "What information can security logs provide for detecting attacks, fraud, and inappropriate usage?",
+    "expected_source": "09_Computer_Security_Log_Management.pdf",
+    "expected_page": 20
+  },
+  {
+    "query": "How do SIEM agents collect, filter, normalize, and transfer log data to a centralized server?",
+    "expected_source": "09_Computer_Security_Log_Management.pdf",
+    "expected_page": 38
+  },
+  {
+    "query": "What is dual authorization and how is it used to restrict privileged functions?",
+    "expected_source": "03_Security_Privacy_Controls.pdf",
+    "expected_page": 50
+  },
+  {
+    "query": "Why should external service providers be monitored for compliance with personnel security requirements?",
+    "expected_source": "03_Security_Privacy_Controls.pdf",
+    "expected_page": 254
+  },
+  {
+    "query": "Why should legal and privacy experts review an organization's email security policy?",
+    "expected_source": "05_Electronic_Mail_Security.pdf",
+    "expected_page": 62
+  },
+  {
+    "query": "What security settings should be configured in email client applications to prevent spam and phishing?",
+    "expected_source": "05_Electronic_Mail_Security.pdf",
+    "expected_page": 12
+  },
+  {
+    "query": "What are the advantages of application layer firewalls?",
+    "expected_source": "04_Public_Web_Server_Security.pdf",
+    "expected_page": 93
+  },
+  {
+    "query": "How does a DMZ protect an organization's internal network when hosting a public web server?",
+    "expected_source": "04_Public_Web_Server_Security.pdf",
+    "expected_page": 88
+  },
+  {
+    "query": "What organizational assumptions and risk tolerances form the foundation of a risk management strategy?",
+    "expected_source": "11_Risk_Assessment_Guide.pdf",
+    "expected_page": 25
+  },
+  {
+    "query": "What information is documented when assessing adversarial and non-adversarial threat events?",
+    "expected_source": "11_Risk_Assessment_Guide.pdf",
+    "expected_page": 45
+  },
+  {
+    "query": "What are the responsibilities of a chief information officer in information security risk management?",
+    "expected_source": "16_Managing_Information_Security_Risk.pdf",
+    "expected_page": 74
+  },
+  {
+    "query": "How does the risk response process communicate decisions and handle remaining residual risk?",
+    "expected_source": "16_Managing_Information_Security_Risk.pdf",
+    "expected_page": 50
+  },
+  {
+    "query": "What are the different contingency plan templates for low, moderate, and high impact information systems?",
+    "expected_source": "10_Contingency_Planning_Guide.pdf",
+    "expected_page": 73
+  },
+  {
+    "query": "What is a tabletop exercise in contingency planning?",
+    "expected_source": "10_Contingency_Planning_Guide.pdf",
+    "expected_page": 43
+  },
+  {
+    "query": "How can an attacker exploit XML schema poisoning in web services?",
+    "expected_source": "13_Secure_Web_Services.pdf",
+    "expected_page": 99
+  },
+  {
+    "query": "How does policy-based access control enforce environment-level security policies?",
+    "expected_source": "13_Secure_Web_Services.pdf",
+    "expected_page": 51
+  },
+  {
+    "query": "What is the difference between system-specific, hybrid, and common security controls?",
+    "expected_source": "07_Introduction_Information_Security.pdf",
+    "expected_page": 26
+  },
+  {
+    "query": "How does an information security program coordinate the allocation of security controls?",
+    "expected_source": "07_Introduction_Information_Security.pdf",
+    "expected_page": 26
+  },
+  {
+    "query": "What are examples of observable system and network events and adverse security events?",
+    "expected_source": "08_Computer_Security_Incident_Handling.pdf",
+    "expected_page": 16
+  },
+  {
+    "query": "What activities help organizations improve their incident handling capabilities?",
+    "expected_source": "08_Computer_Security_Incident_Handling.pdf",
+    "expected_page": 16
+  }
+]

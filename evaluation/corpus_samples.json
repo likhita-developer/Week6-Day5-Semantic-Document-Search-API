@@ -1,0 +1,402 @@
+{
+  "09_Computer_Security_Log_Management.pdf": [
+    {
+      "source": "09_Computer_Security_Log_Management.pdf",
+      "page": 20,
+      "section": null,
+      "text": " \n302\n \nStatus code for the response; in the HTTP protocol standards, code 302 corresponds to “found” \n494\n \nSize of the response in bytes \nFigure 2-3.  Web Server Log Entry Examples \n \n2.1.4 \n                                                  \nUsefulness of Logs \nThe categories of logs described in Sections 2.1.1 through 2.1.3 typically contain different types of \ninformation.  Accordingly, some logs are generally more likely than others to record information that \nwould be helpful for different situations, such as detecting attacks, fraud, and inappropriate usage.  For \n \n10  \nThis log entry shows malicious activity.  The attack is attempting to transfer a file called “nikons” from the host at IP \naddress 192.168.1.214 to the Web server, set the file to be executable, then run it, most likely with the privileges of the Web \nserver. \n \n2-6"
+    },
+    {
+      "source": "09_Computer_Security_Log_Management.pdf",
+      "page": 38,
+      "section": null,
+      "text": "GUIDE TO COMPUTER SECURITY LOG MANAGEMENT \nagents to be installed on each log generating host; the agents perform filtering, aggregation, and \nnormalization for a particular type of log.  The agents are also responsible for transferring log data from \nthe individual hosts to a centralized SIEM server on a real-time or near-real-time basis.  Other SIEM \nproducts are agentless and rely on an SIEM server to pull data from the logging hosts and perform the \nfunctions that agents normally perform.   \nSIEM products usually support several dozen types of log sources, including generic formats such as \nsyslog.  Because the SIEM products typically understand the meaning of each logged field for specific log \nsource formats, an SIEM-based log management infrastructure is usually superior to a syslog-based \ninfrastructure in performing normalization, analysis, and correlation of log data from multiple log sources.  \nSIEM products can analyze data from many sources, identify significant events, and initiate automated \nresponses if desired.  SIEM products may also include analysis GUIs, security knowledge bases, incident \ntracking and reporting capabilities, and asset information storage and correlation capabilities.  SIEM \nproducts also usually offer capabilities to protect the confidentiality, integrity, and availability of log data. \nAlthough SIEM software"
+    },
+    {
+      "source": "09_Computer_Security_Log_Management.pdf",
+      "page": 30,
+      "section": null,
+      "text": " keep log sources’ clocks \nconsistent with each other. \n25  \nFederal agencies must use Federal Information Processing Standard (FIPS) approved encryption algorithms contained in \nvalidated cryptographic modules.  Because SHA is a FIPS-approved algorithm and MD5 is not, Federal agencies must use \nSHA instead of MD5 for message digests.  The Cryptographic Module Validation Program (CMVP) at NIST coordinates \nFIPS testing; the CMVP Web site is located at http://csrc.nist.gov/cryptval/.  FIPS 180-2, Secure Hash Standard, is available \nat http://csrc nist.gov/publications/fips/fips180-2/fips180-2withchangenotice.pdf.  SHA-1 has been the most commonly used \nversion of SHA; however, NIST has announced that Federal agencies should plan on transitioning from SHA-1 to stronger \nforms of SHA (e.g., SHA-224, SHA-256) by 2010.  For more information, see NIST comments from August 2004 posted at \nhttp://csrc nist.gov/hash standards comments.pdf, as well as http://www nsrl nist.gov/collision.html.  Organizations should \nconsider using SHA-"
+    }
+  ],
+  "03_Security_Privacy_Controls.pdf": [
+    {
+      "source": "03_Security_Privacy_Controls.pdf",
+      "page": 50,
+      "section": null,
+      "text": " the system, physical access controls are addressed by the \ncontrols in the Physical and Environmental Protection (PE) family. \nRelated Controls:  AC-2, AC-4, AC-5, AC-6, AC-16, AC-17, AC-18, AC-19, AC-20, AC-21, AC-22, AC-\n24, AC-25, AT-2, AT-3, AU-9, CA-9, CM-5, CM-11, IA-2, IA-5, IA-6, IA-7, IA-11, MA-3, MA-4, MA-5, \nMP-4, PM-2, PS-3, PT-2, PT-3, SA-17, SC-2, SC-3, SC-4, SC-12, SC-13, SC-28, SC-31, SC-34, SI-4, SI-8. \nControl Enhancements: \n(1) ACCESS ENFORCEMENT | RESTRICTED ACCESS TO PRIVILEGED FUNCTIONS  \n[Withdrawn: Incorporated into AC-6.] \n(2) ACCESS ENFORCEMENT | DUAL AUTHORIZATION \nEnforce dual authorization for [Assignment"
+    },
+    {
+      "source": "03_Security_Privacy_Controls.pdf",
+      "page": 254,
+      "section": null,
+      "text": " personnel who possess organizational \ncredentials and/or badges, or who have system privileges within [Assignment: organization-\ndefined time period]; and \ne. Monitor provider compliance with personnel security requirements. \nDiscussion:  External provider refers to organizations other than the organization operating or \nacquiring the system. External providers include service bureaus, contractors, and other \norganizations that provide system development, information technology services, testing or \nassessment services, outsourced applications, and network/security management. Organizations \nexplicitly include personnel security requirements in acquisition-related documents. External \nproviders may have personnel working at organizational facilities with credentials, badges, or \nsystem privileges issued by organizations. Notifications of external personnel changes ensure the \nappropriate termination of privileges and credentials. Organizations define the transfers and \nterminations deemed reportable by security-related characteristics that include functions, roles, \nand the nature of credentials or privileges associated with transferred or terminated individuals. \nRelated Controls:  AT-2, AT-3, MA-5, PE-3, PS-2, PS-3, PS-4, PS-5, PS-6, SA-5, SA-9, SA-21. \nControl Enhancements:  None. \nReferences:  [SP 800-35], [SP"
+    },
+    {
+      "source": "03_Security_Privacy_Controls.pdf",
+      "page": 250,
+      "section": null,
+      "text": " \nPS-3 \nPERSONNEL SCREENING \n \nControl: \na. Screen individuals prior to authorizing access to the system; and \nb. Rescreen individuals in accordance with [Assignment: organization-defined conditions \nrequiring rescreening and, where rescreening is so indicated, the frequency of rescreening]. \nDiscussion:  Personnel screening and rescreening activities reflect applicable laws, executive \norders, directives, regulations, policies, standards, guidelines, and specific criteria established for \nthe risk designations of assigned positions. Examples of personnel screening include background \ninvestigations and agency checks. Organizations may define different rescreening conditions and \nfrequencies for personnel accessing systems based on types of information processed, stored, or \ntransmitted by the systems. \nRelated Controls:  AC-2, IA-4, MA-5, PE-2, PM-12, PS-2, PS-6, PS-7, SA-21. \nControl Enhancements: \n(1) PERSONNEL SCREENING | CLASSIFIED INFORMATION \nVerify that individuals accessing a system processing, storing, or transmitting classified \ninformation are cleared and indoctrinated to the highest classification level of the \ninformation to which they have access on the system. \nDiscussion:"
+    }
+  ],
+  "Pride_and_Prejudice.txt": [
+    {
+      "source": "Pride_and_Prejudice.txt",
+      "page": null,
+      "section": null,
+      "text": " sure\nshe can have no objection. Come, Kitty, I want you upstairs.” And\ngathering her work together, she was hastening away, when Elizabeth\ncalled out,--\n\n“Dear ma’am, do not go. I beg you will not go. Mr. Collins must excuse\nme. He can have nothing to say to me that anybody need not hear. I am\ngoing away myself.”\n\n“No, no, nonsense, Lizzy. I desire you will stay where you are.” And\nupon Elizabeth’s seeming really, with vexed and embarrassed looks, about\nto escape, she added, “Lizzy, I _insist_ upon your staying and hearing\nMr. Collins.”\n\nElizabeth would not oppose such an injunction; and a moment’s\nconsideration making her also sensible that it would be wisest to get it\nover as soon and as quietly as possible, she sat down again, and tried\nto conceal, by incessant employment, the feelings which were divided\nbetween distress and diversion. Mrs. Bennet and Kitty walked off, and as\nsoon as they were gone, Mr. Collins began,--\n\n“Believe me, my dear Miss Elizabeth, that your modesty, so far from\ndoing you any disservice"
+    },
+    {
+      "source": "Pride_and_Prejudice.txt",
+      "page": null,
+      "section": null,
+      "text": " my letters sometimes convey no ideas at all to my correspondents.”\n\n“Your humility, Mr. Bingley,” said Elizabeth, “must disarm reproof.”\n\n“Nothing is more deceitful,” said Darcy, “than the appearance of\nhumility. It is often only carelessness of opinion, and sometimes an\nindirect boast.”\n\n“And which of the two do you call _my_ little recent piece of modesty?”\n\n“The indirect boast; for you are really proud of your defects in\nwriting, because you consider them as proceeding from a rapidity of\nthought and carelessness of execution, which, if not estimable, you\nthink at least highly interesting. The power of doing anything with\nquickness is always much prized by the possessor, and often without any\nattention to the imperfection of the performance. When you told Mrs.\nBennet this morning, that if you ever resolved on quitting Netherfield\nyou should be gone in five minutes, you meant it to be a sort of\npanegyric, of compliment to yourself; and yet what is there so very\nlaudable in a precipitance which must leave very necessary business\nundone, and can be of no real advantage to yourself or anyone else"
+    },
+    {
+      "source": "Pride_and_Prejudice.txt",
+      "page": null,
+      "section": null,
+      "text": "usion; and, after listening a moment, she heard somebody running\nupstairs in a violent hurry, and calling loudly after her. She opened\nthe door, and met Maria in the landing-place, who, breathless with\nagitation, cried out,--\n\n[Illustration:\n\n     “In Conversation with the ladies”\n\n[Copyright 1894 by George Allen.]]\n\n“Oh, my dear Eliza! pray make haste and come into the dining-room, for\nthere is such a sight to be seen! I will not tell you what it is. Make\nhaste, and come down this moment.”\n\nElizabeth asked questions in vain; Maria would tell her nothing more;\nand down they ran into the dining-room which fronted the lane, in quest\nof this wonder; it was two ladies, stopping in a low phaeton at the\ngarden gate.\n\n“And is this all?” cried Elizabeth. “I expected at least that the pigs\nwere got into the garden, and here is nothing but Lady Catherine and her\ndaughter!”\n\n“La! my dear,” said Maria, quite shocked at the mistake, “it is not Lady\nCatherine. The old lady is Mrs. Jenkinson, who lives with them. The\nother is Miss"
+    }
+  ],
+  "05_Electronic_Mail_Security.pdf": [
+    {
+      "source": "05_Electronic_Mail_Security.pdf",
+      "page": 62,
+      "section": null,
+      "text": "GUIDELINES ON ELECTRONIC MAIL SECURITY \nadd a legal disclaimer to all incoming and outgoing messages, ensuring recipients understand the legal \nweight (or lack thereof) of the emails received from or through the organization.   \nAppropriate legal, privacy, personnel, and human resources authorities should be consulted when forming \nthe policy.  Inevitably, this means having the policy reviewed by experts to ensure that it is legally correct \nand does not infringe upon the rights of employees.  Additionally, it is important to investigate all areas of \nan organization to determine how workers go about their work and what level of security is most \nappropriate.  Completely restricting access to Internet resources might solve most security issues at a \nstroke, but this is usually an unacceptable tradeoff.  This is where email filtering tools can help, enabling \nsecurity policies to be more easily converted from theory into practice. \nAs previously mentioned, personal email accounts are problematic, especially those accessed via a Web \nbrowser that tend to bypass the email content filtering controls.   In particular, if a user is using an SSL-\nencrypted Web page for personal email access and the organization does not decrypt and analyze SSL-\nencrypted HTTPS traffic, the content may be allowed out or in even though it would not be if"
+    },
+    {
+      "source": "05_Electronic_Mail_Security.pdf",
+      "page": 12,
+      "section": null,
+      "text": "   \nIn many respects, the client side of email represents a greater risk to security than the mail server.  \nNumerous issues need to be carefully considered and addressed to provide an appropriate level of security \nfor mail clients.  Securely installing, configuring, and using mail client applications would generally \ninclude the following steps: \n\u001f Patch and upgrade the mail client applications \n\u001f Configure mail client security features, such as disabling automatic opening of messages and enabling \nanti-spam and anti-phishing features \n\u001f Configure mailbox authentication and access \nES-4"
+    },
+    {
+      "source": "05_Electronic_Mail_Security.pdf",
+      "page": 52,
+      "section": null,
+      "text": "– Password hash files and other files used in authentication \n– Files containing authorization information used in controlling access \n– Cryptographic key material used in confidentiality, integrity, and non-repudiation services \n\u001f Server log and system audit files  \n\u001f System software and configuration files.  \nEnsure that the mail server application executes only under a unique individual user and group identity \nwith very restrictive access controls.  Thus, new user and group identities to be used exclusively by the \nmail server software need to be established.  The new user and new group should be independent and \nunique from all other users and groups.  This is a prerequisite for implementing the access controls \ndescribed in the following steps.  Although the server may initially have to run with root (Unix) or \nadministrator/system (Windows) privileges to bind to the necessary TCP ports, do not allow the server to \ncontinue to run at this level of access. \nIn addition, use the mail server operating system to limit files accessed by the mail service processes.  \nThese processes should have read-only access to those files necessary to perform the service and should \nhave no access to other files, such as server log files.  Use mail server host operating system access \ncontrols to enforce the following: \n\u001f Temporary"
+    }
+  ],
+  "04_Public_Web_Server_Security.pdf": [
+    {
+      "source": "04_Public_Web_Server_Security.pdf",
+      "page": 93,
+      "section": null,
+      "text": " secure type of firewall and have numerous advantages \nover packet filtering routers and stateful inspection firewalls, including the following: \n\u001f Logging capabilities \n\u001f Filtering capabilities (can filter specific types of Web content and specific HTTP commands) \n\u001f Protocol conformance \n\u001f Validation of protocol behaviors \n\u001f Integrated signature-based detection of application layer attacks \n\u001f Ease of configuration \n\u001f User authentication capabilities. \nThe primary disadvantages that application layer firewalls have when compared to packet filtering routers \nand stateful inspection firewalls are as follows: \n\u001f Speed of throughput (if platform is not adequately sized) \n\u001f Cost (if high-end hardware is required to operate efficiently) \n\u001f Inadequate support for less popular and new protocols.  \nAlthough not strictly a limitation, some application layer firewalls are implemented on hosts running \ngeneral-purpose OSs (e.g., Windows, Linux, Unix).  This arrangement introduces an added layer of \ncomplexity and some additional risk because the general-purpose OS must also be secured in addition to \nthe firewall software itself.  Application layer firewalls are increasingly being deployed as appliance-\nbased devices, which may use specialized OSs.  Routers and stateful inspection firewalls also typically \nrun on specialized OSs. \nTo successfully protect a Web server"
+    },
+    {
+      "source": "04_Public_Web_Server_Security.pdf",
+      "page": 88,
+      "section": null,
+      "text": "GUIDELINES ON SECURING PUBLIC WEB SERVERS \n \n \noffers the most benefits with the least amount of risk for most organizations.  The DMZ allows access to \nthe resources located within it to both internal and external users.  There are a wide variety of DMZ \nconfigurations, each with its own strengths and weaknesses.   \nCreating a DMZ involves placing a firewall between an organization’s border router and its internal \nnetwork, and creating a new network segment that can only be reached through the DMZ device.  The \nWeb server is placed on the new segment, along with other network infrastructure components and \nservers that need to be externally accessible.  In some configurations, the border router itself may act as a \nbasic firewall.  Figure 8-1 illustrates an example of this simple DMZ using a router with access control \nlists (ACL) to restrict certain types of network traffic to and from the DMZ. \n \n \nFigure 8-1.  Simple Single-Firewall DMZ \nA single-firewall DMZ is a low-cost approach because the organization needs only to add a single \nfirewall and use its existing border router to provide protection to the DMZ.  It is usually appropriate only \nfor small organizations that face a"
+    },
+    {
+      "source": "04_Public_Web_Server_Security.pdf",
+      "page": 113,
+      "section": null,
+      "text": "GUIDELINES ON SECURING PUBLIC WEB SERVERS \n \n \n9.6 \nChecklist for Administering the Web Server \nCompleted \nAction \n \nPerform logging \n \nUse the combined log format for storing the Transfer Log or manually configure \nthe information described by the combined log format to be the standard format \nfor the Transfer Log \n \nEnable the Referrer Log or Agent Log if the combined log format is unavailable \n \nEstablish different log file names for different virtual Web sites that may be \nimplemented as part of a single physical Web server \n \nUse the remote user identity as specified in RFC 1413 \n \nStore logs on a separate (syslog) host \n \nEnsure there is sufficient capacity for the logs \n \nArchive logs according to organizational requirements \n \nReview logs daily  \n \nReview logs weekly (for more long-term trends) \n \nUse automated log file analysis tool(s) \n \nPerform Web server backups \n \nCreate a Web server backup policy \n \nBack up Web server differentially or incrementally on a daily to weekly basis  \n \nBack up Web server fully on a weekly to monthly basis  \n \nPeriodically archive backups  \n \nMaintain an authoritative copy of Web site(s) \n \nRecover from a compromise \n \nReport the incident to the organization’s computer incident response capability \n \nIsolate the compromised system(s) or"
+    }
+  ],
+  "11_Risk_Assessment_Guide.pdf": [
+    {
+      "source": "11_Risk_Assessment_Guide.pdf",
+      "page": 25,
+      "section": null,
+      "text": ", assessment approaches, and analysis approaches to use \nunder varying circumstances. \n \n \n \n \n \n \n                                                 \n33 NIST Special Publication 800-39 describes how organizational culture affects risk management. \n34 NIST Special Publication 800-39 defines an organization’s risk frame as the set of assumptions, constraints, risk \ntolerances, priorities, and trade-offs that underpin the organization’s risk management strategy—establishing a solid \nfoundation for managing risk and bounding its risk-based decisions.  \nTHE USE OF RISK MODELS \nA single risk model (consisting of a fixed set of factors, a fixed assessment scale for each factor, and a \nfixed algorithm for combining factors) cannot meet the diverse needs of the organizations in the public \nand private sectors that rely on Special Publication 800-30. For example, while some organizations may \nemphasize adversarial threats and provide detailed information about such threats, other organizations \nmay choose instead to focus on non-adversarial threats, providing greater detail for those types of \nthreats and lesser detail for adversarial threats. Therefore, the risk models developed by organizations \nwith different assumptions regarding threats will involve different factors as well as different levels of \ndetail. \nSimilarly, within a single organization or community of interest"
+    },
+    {
+      "source": "11_Risk_Assessment_Guide.pdf",
+      "page": 45,
+      "section": null,
+      "text": "Special Publication 800-30                                                                              \nGuide for Conducting Risk Assessments \n________________________________________________________________________________________________ \nCHAPTER 3 \n \nPAGE 36 \n• Tables I-4 and I-6 provide descriptions of column headings for key data elements used in risk determinations for \nadversarial and non-adversarial threat events, respectively; and \n• Tables I-5 and I-7 provide templates for summarizing/documenting key data elements used in risk determinations \nfor adversarial and non-adversarial threat events, respectively. \nThe information produced in Task 2-6 provides risk inputs to the risk tables in Appendix I. \n \n \n \n \n \n \n \n \n \n \nSummary of Key Activities – Task 2-6 \n• \nIdentify risk and uncertainty determination inputs (see Table I-1, as tailored by the \norganization). \n• \nDetermine risk (see Table I-2 and Table I-3, as tailored by the organization); update Column \n13 in Table I-5 for adversarial risk and Column 11 in Table I-7 for non-adversarial risk."
+    },
+    {
+      "source": "11_Risk_Assessment_Guide.pdf",
+      "page": 52,
+      "section": null,
+      "text": " information system to be \nauthorized for operation by an authorizing official and \nexcludes separately authorized systems, to which the \ninformation system is connected. \nAuthorizing Official \n[CNSSI No. 4009] \nSenior (federal) official or executive with the authority to \nformally assume responsibility for operating an \ninformation system at an acceptable level of risk to \norganizational operations (including mission, functions, \nimage, or reputation), organizational assets, individuals, \nother organizations, and the Nation. \nAvailability \n[44 U.S.C., Sec. 3542] \nEnsuring timely and reliable access to and use of \ninformation.  \nChief Information Officer \n[PL 104-106, Sec. 5125(b)] \nAgency official responsible for: \n(i) Providing advice and other assistance to the head of \nthe executive agency and other senior management \npersonnel of the agency to ensure that information \ntechnology is acquired and information resources are \nmanaged in a manner that is consistent with laws, \nExecutive Orders, directives, policies, regulations, and \npriorities established by the head of the agency; \n(ii) Developing, maintaining, and facilitating the \nimplementation of a sound and integrated information \ntechnology architecture for the agency; and  \n"
+    }
+  ],
+  "16_Managing_Information_Security_Risk.pdf": [
+    {
+      "source": "16_Managing_Information_Security_Risk.pdf",
+      "page": 74,
+      "section": null,
+      "text": "Special Publication 800-39 \n             Managing Information Security Risk \n                                                                                                              Organization, Mission, and Information System View \n________________________________________________________________________________________________ \nAPPENDIX D \n \n PAGE D-3 \nD.3   CHIEF INFORMATION OFFICER \nThe chief information officer69 is an organizational official responsible for: (i) designating a \nsenior information security officer; (ii) developing and maintaining information security policies, \nprocedures, and control techniques to address all applicable requirements; (iii) overseeing \npersonnel with significant responsibilities for information security and ensuring that the personnel \nare adequately trained; (iv) assisting senior organizational officials concerning their security \nresponsibilities; and (v) in coordination with other senior officials, reporting annually to the head \nof the federal agency on the overall effectiveness of the organization’s information security \nprogram, including progress of remedial actions. The chief information officer, with the support \nof the risk executive (function) and the senior information security officer, works closely with \nauthorizing officials and their designated representatives to help ensure that: \n• \nAn organization-wide information security program is effectively implemented resulting in \nadequate security for all organizational information systems and environments of operation \nfor those systems; \n• \nInformation security considerations are integrated into programming"
+    },
+    {
+      "source": "16_Managing_Information_Security_Risk.pdf",
+      "page": 50,
+      "section": null,
+      "text": "Special Publication 800-39 \n             Managing Information Security Risk \n                                                                                                              Organization, Mission, and Information System View \n________________________________________________________________________________________________ \nCHAPTER 3 \n \nPAGE 41 \ncommunicated to the decision makers responsible for risk response. In certain situations, there are recurring cycles \nbetween the risk assessment step and the risk response step until particular objectives are achieved. Based on the course \nof action selected during the risk response step, some residual risk may remain. Under certain circumstances, the level \nof residual risk could trigger a reassessment of risk. This reassessment is typically incremental (assessing only the new \ninformation) and differential (assessing how the new information changes the overall risk determination). \nThe aggregation of risk assessment results from all three tiers drives the management of portfolios of risks undertaken \nby organizations. Identified risks common to more than one mission/business function within organizations may also be \nthe source for future assessment activities at Tier 1, such as root-cause analysis. Gaining a better understanding of the \nreasons why certain risks are more common or frequent assists decision makers in selecting risk responses that address \nunderlying (or root-cause) problems instead of solely focusing on the surface issues surrounding the existence of the \nrisks. The results of risk"
+    },
+    {
+      "source": "16_Managing_Information_Security_Risk.pdf",
+      "page": 24,
+      "section": null,
+      "text": " organizational Web sites (e.g., cyber vandalism), to insider \n                                                 \n30 Investment strategies can include organizational approaches to: (i) replacing legacy information systems (e.g., \nphasing items in gradually, replacing entirely); (ii) outsourcing and using external providers of information systems and \nservices; and (iii) internal development vs. acquisition of commercially available information technology products."
+    }
+  ],
+  "10_Contingency_Planning_Guide.pdf": [
+    {
+      "source": "10_Contingency_Planning_Guide.pdf",
+      "page": 73,
+      "section": null,
+      "text": "CONTINGENCY PLANNING GUIDE FOR FEDERAL INFORMATION SYSTEMS \n \nAppendix A—Sample Information System Contingency Plan Templates \nSample templates are provided to address NIST SP 800-53 security controls for each of the three different \nFIPS 199 impact levels.  The templates provided are guides and may be customized and adapted as \nnecessary to best fit the system or organizational requirements for contingency planning.  Appendix A.1 \ncan be used for low-impact systems, Appendix A.2 for moderate- impact systems, and Appendix A.3 for \nhigh-impact systems. \nA.1 \nSample Template for Low-Impact Systems \n \n{System name} \n \nSecurity Categorization: Low \n \n \n \n{Organization Name} \n \n \nInformation System Contingency Plan (ISCP) \n \n \nVersion [Insert #] \n \n \n[Date] \n \n \n \nPrepared by \n \n[Organization Name] \n[Street Address] \n[City, State, and Zip Code] \nAPPENDIX A \n \nA.1-1"
+    },
+    {
+      "source": "10_Contingency_Planning_Guide.pdf",
+      "page": 143,
+      "section": null,
+      "text": " the event that the \nuser has to move from their main computing location to an \nalternate site.  \nComputer:   \nA device that accepts digital data and manipulates the \ninformation based on a program or sequence of instructions for \nhow data is to be processed. \nContingency Planning:    \n \nSee Information System Contingency Plan. \nContinuity of Operations (COOP) Plan:  A predetermined set of instructions or procedures that describe \nhow an organization’s mission essential functions will be \nsustained within 12 hours and for up to 30 days as a result of a \ndisaster event before returning to normal operations. \nDisaster Recovery Plan (DRP):   \nA written plan for recovering one or more information systems at \nan alternate facility in response to a major hardware or software \nfailure or destruction of facilities.   \nDisruption:   \nAn unplanned event that causes an information system to be \ninoperable for a length of time (e.g., minor or extended power \noutage, extended unavailable network, or equipment or facility \ndamage or destruction).  \nHot Site:   \nA fully operational offsite data processing facility equipped with \nhardware and software, to be used in the event of an information \nsystem disruption.   \nAPPEND"
+    },
+    {
+      "source": "10_Contingency_Planning_Guide.pdf",
+      "page": 43,
+      "section": null,
+      "text": "exercise participants questions related to the scenario, which initiates a discussion among the \nparticipants of roles, responsibilities, coordination, and decision making.  A tabletop exercise is \ndiscussion-based only and does not involve deploying equipment or other resources.  \n \nFunctional Exercises.  Functional exercises allow personnel to validate their operational \nreadiness for emergencies by performing their duties in a simulated operational environment.  \nFunctional exercises are designed to exercise the roles and responsibilities of specific team \nmembers, procedures, and assets involved in one or more functional aspects of a plan (e.g., \ncommunications, emergency notifications, system equipment setup).  Functional exercises vary in \ncomplexity and scope, from validating specific aspects of a plan to full-scale exercises that \naddress all plan elements.28  Functional exercises allow staff to execute their roles and \nresponsibilities as they would in an actual emergency situation, but in a simulated manner.  \n \nExercises \nAn exercise is a simulation of an emergency designed to validate the viability of one \nor more aspects of an ISCP.  In an exercise, personnel with roles and \nresponsibilities in a particular ISCP meet to validate the content of a plan through \ndiscussion of their roles and their responses to emergency situations, execution of \nresponses in a simulated operational"
+    }
+  ],
+  "13_Secure_Web_Services.pdf": [
+    {
+      "source": "13_Secure_Web_Services.pdf",
+      "page": 99,
+      "section": null,
+      "text": "GUIDE TO SECURE WEB SERVICES \nA.4.2 \nSchema Poisoning \nXML schemas provide formatting instructions for parsers when interpreting XML documents.  Schemas \nare used for all of the major XML standard grammars coming out of OASIS.  Because these schemas \ndescribe necessary preprocessing instructions, they are susceptible to poisoning.  An attacker may attempt \nto compromise the schema in its stored location and replace it with a similar but modified one that will \neither cause valid XML documents to be rejected, or cause invalid or malicious XML documents to be \naccepted by the application. \nSimilarly, such attacks can be used to manipulate data if the data types described in the schema are also \ncompromised (e.g., by changing dates to integers when the Web service is performing arithmetic \noperations, or by modifying the data encoding to enable obfuscation of data that will eventually reach the \nXML parser and be reformed into attack code, similar to the way a Unicode attack traverses directories \nvia Web servers). \nA.4.3 \nSpoofing of UDDI/ebXML Messages \nDense groups of UDDI or ebXML garbage data can obscure query results related to specific providers.  \nGarbage data within UDDI is defined"
+    },
+    {
+      "source": "13_Secure_Web_Services.pdf",
+      "page": 45,
+      "section": null,
+      "text": "509 certificate or an XML-based token such as a SAML \nassertion. \nWS-Federation expands on WS-Trust by providing various protocols by which STSs (interchangeably \ncalled Identity Providers in WS-Federation), requesters, and providers can interact with one another to \nallow Web services to trust each other across organizational boundaries.  Each organization is a separate \ntrust realm. WS-Federation allows Web services to communicate between multiple trust realms.  \nAdditionally, WS-Federation provides two profiles for how requesters interact with providers and STSs: \nthe active requester profile and the passive requester profile.  The passive requester profile details how \nmessages should be passed between a requester Web browser, the provider, the Identity Providers (IPs) \nand STSs of both organizations so that WS-Federation can be used within the context of Web \napplications, providing users with a single sign-on experience.  The active requester profile details how \nrequesters should interact with the provider and the IP/STSs to access a provider in another trust realm. \n33 \nA summary of the Liberty Alliance Identity Web Services Framework can be found in the Liberty ID-WSF Overview v 1.1, \navailable at http://www.projectliberty.org"
+    },
+    {
+      "source": "13_Secure_Web_Services.pdf",
+      "page": 51,
+      "section": null,
+      "text": ".5.1.3 Policy-Based Access Control \nPolicy-based access control (PBAC) is a logical and somewhat bounded extension of ABAC that is useful \nfor enforcing strict environment-level access control policies.  PBAC introduces the notion of a policy \nauthority, which serves as the access decision point for the environment in question.  PBAC leverages the \ngranular policy rule functions inherent to ABAC; it focuses more on automatically enforcing mandatory \naccess controls (MAC), which are traditionally much more bounded than discretionary controls. \n3-16"
+    }
+  ],
+  "07_Introduction_Information_Security.pdf": [
+    {
+      "source": "07_Introduction_Information_Security.pdf",
+      "page": 26,
+      "section": null,
+      "text": "• Coordinating with system owners, common control providers, and system security \nofficers on the allocation of security controls as system-specific, hybrid, or common \ncontrols."
+    },
+    {
+      "source": "07_Introduction_Information_Security.pdf",
+      "page": 9,
+      "section": null,
+      "text": "NIST SP 800-12 REV. 1  \n \n \nAN INTRODUCTION TO INFORMATION SECURITY \n \n \n \nvii \nThis publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-12r1 \n9.1.4 User Authentication ............................................................................ 54 \n9.2 Implementation Issues .................................................................................... 54 \n9.2.1 Selecting Design and Implementation Standards ............................... 55 \n9.2.2 Deciding between Software, Hardware, or Firmware Implementations ..  \n \n ........................................................................................................... 55 \n9.2.3 Managing Keys ................................................................................... 55 \n9.2.4 Security of Cryptographic Modules ..................................................... 56 \n9.2.5 Applying Cryptography to Networks ................................................... 56 \n9.2.6 Complying with Export Rules .............................................................. 57 \n9.3 Interdependencies ........................................................................................... 57 \n9.4 Cost Considerations ........................................................................................ 58 \n9.4.1 Direct Costs ........................................................................................ 58 \n9.4.2 Indirect Costs ..................................................................................... 58 \n10 Control Families ................................................................................................... 59 \n10.1 Access Control (AC) ...................................................................................... 59 \n10.2 Awareness"
+    },
+    {
+      "source": "07_Introduction_Information_Security.pdf",
+      "page": 83,
+      "section": null,
+      "text": ") 800-53A Revision 4, Assessing Security and \nPrivacy Controls in Systems and Organizations, National Institute of \nStandards and Technology, Gaithersburg, Maryland, December 2014, 487pp. \nhttps://doi.org/10.6028/NIST.SP.800-53Ar4  \n[SP800-57 \npart 1] \nNIST Special Publication (SP) 800-57 part 1 Revision 4, Recommendation \nfor Key Management, Part 1: General, National Institute of Standards and \nTechnology, Gaithersburg, Maryland, January 2016, 160pp. \nhttps://doi.org/10.6028/NIST.SP.800-57pt1r4  \n[SP800-57 \npart 2] \nNIST Special Publication (SP) 800-57 part 2, Recommendation for Key \nManagement, Part 2: Best Practices for Key Management Organizations, \nNational Institute of Standards and Technology, Gaithersburg, Maryland, \nAugust 2005, 79pp.  \nhttps://doi.org/10.6028/NIST.SP.800-57p2  \n[SP800-57 \npart 3] \nNIST Special"
+    }
+  ],
+  "Risk_Assessment_Plan.docx": [
+    {
+      "source": "Risk_Assessment_Plan.docx",
+      "page": null,
+      "section": null,
+      "text": "Establish mechanisms for continuous feedback and improvement, ensuring that lessons learned from previous risk management activities are incorporated into future plans."
+    },
+    {
+      "source": "Risk_Assessment_Plan.docx",
+      "page": null,
+      "section": null,
+      "text": "Describe how each risk will be monitored throughout the policy’s lifecycle. Include the frequency of reviews and updates to the risk register."
+    },
+    {
+      "source": "Risk_Assessment_Plan.docx",
+      "page": null,
+      "section": null,
+      "text": "Identify any legal or compliance risks associated with the policy. Include risks related to breaches of existing laws or failure to meet new legislative requirements."
+    }
+  ],
+  "Policy_Template.docx": [
+    {
+      "source": "Policy_Template.docx",
+      "page": null,
+      "section": null,
+      "text": "This section details how and when the policy will be reviewed, including the process for updating or amending the policy in response to changing circumstances. For example:"
+    },
+    {
+      "source": "Policy_Template.docx",
+      "page": null,
+      "section": null,
+      "text": "[Objective 2]"
+    },
+    {
+      "source": "Policy_Template.docx",
+      "page": null,
+      "section": null,
+      "text": "Department of [X]: Responsible for [specific role]."
+    }
+  ],
+  "14_Risk_Management_Framework.pdf": [
+    {
+      "source": "14_Risk_Management_Framework.pdf",
+      "page": 87,
+      "section": null,
+      "text": "NIST SP 800-37, REVISION 2                                 RISK MANAGEMENT FRAMEWORK FOR INFORMATION SYSTEMS AND ORGANIZATIONS \n                                                                                                                                                          A System Life Cycle Approach for Security and Privacy                                                           \n________________________________________________________________________________________________ \nCHAPTER THREE \n \n PAGE 68 \nThis publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-37r2 \nExpected Outputs:  A plan of action and milestones detailing the findings from the security and privacy \nassessment reports that are to be remediated. \nPrimary Responsibility:  System Owner; Common Control Provider. \nSupporting Roles:  Information Owner or Steward; System Security Officer; System Privacy Officer; Senior \nAgency Information Security Officer; Senior Agency Official for Privacy; Control Assessor; Chief Acquisition \nOfficer. \nSystem Development Life Cycle Phase:  New – Implementation/Assessment. \nExisting – Operations/Maintenance. \nDiscussion:  The plan of action and milestones is included as part of the authorization package. The plan \nof action and milestones describes the actions that are planned to correct deficiencies in the controls \nidentified during the assessment of the controls and during continuous monitoring. The plan of action and \nmilestones includes tasks to be accomplished with a recommendation for completion before or after"
+    },
+    {
+      "source": "14_Risk_Management_Framework.pdf",
+      "page": 42,
+      "section": null,
+      "text": ", efficient, or cost-effective to do so. For example, while the control assessment \ntasks are listed after the control implementation tasks, organizations may begin the assessment \nof controls as soon as they are implemented but prior to the complete implementation of all \n                                                 \n51 Appendix D describes the roles and responsibilities of key participants involved in organizational risk management \nand the execution of the RMF. Many risk management roles defined in this publication have counterpart roles defined \nin the SDLC process. \nT \nRMF ALIGNMENT WITH THE SDLC \nThe best RMF implementation is one that is indistinguishable from the routine SDLC processes \ncarried out by organizations. That is, RMF tasks are closely aligned with the ongoing activities in \nthe SDLC processes, ensuring the seamless integration of security and privacy protections into \norganizational systems—and taking maximum advantage of the artifacts generated by the SDLC \nprocesses to produce the necessary evidence in authorization packages to facilitate credible, \nrisk-based decision making by senior leaders in organizations."
+    },
+    {
+      "source": "14_Risk_Management_Framework.pdf",
+      "page": 105,
+      "section": null,
+      "text": "NIST SP 800-37, REVISION 2                                 RISK MANAGEMENT FRAMEWORK FOR INFORMATION SYSTEMS AND ORGANIZATIONS \n                                                                                                                                                          A System Life Cycle Approach for Security and Privacy                                                           \n________________________________________________________________________________________________ \nAPPENDIX A \n \n PAGE 86 \nThis publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-37r2 \n[ISO 15026-1] \nInternational Organization for Standardization/International \nElectrotechnical Commission/Institute of Electrical and Electronics \nEngineers (ISO/IEC/IEEE) 15026-1:2013, Systems and software \nengineering—Systems and software assurance—Part 1: Concepts and \nvocabulary, May 2015. \nhttps://www.iso.org/standard/62526.html  \n[ISO 15288] \nInternational Organization for Standardization/International \nElectrotechnical Commission/Institute of Electrical and Electronics \nEngineers (ISO/IEC/IEEE) 15288:2015, Systems and software engineering—\nSystems life cycle processes, May 2015. \nhttps://www.iso.org/standard/63711.html  \n[ISO 15408-1] \nInternational Organization for Standard"
+    }
+  ],
+  "08_Computer_Security_Incident_Handling.pdf": [
+    {
+      "source": "08_Computer_Security_Incident_Handling.pdf",
+      "page": 16,
+      "section": null,
+      "text": " also advice on maintaining and \nenhancing existing capabilities. \n2.1 \nEvents and Incidents \nAn event is any observable occurrence in a system or network. Events include a user connecting to a file \nshare, a server receiving a request for a web page, a user sending email, and a firewall blocking a \nconnection attempt. Adverse events are events with a negative consequence, such as system crashes, \npacket floods, unauthorized use of system privileges, unauthorized access to sensitive data, and execution \nof malware that destroys data. This guide addresses only adverse events that are computer security-\nrelated, not those caused by natural disasters, power failures, etc. \nA computer security incident is a violation or imminent threat of violation1 of computer security policies, \nacceptable use policies, or standard security practices. Examples of incidents2 are: \n An attacker commands a botnet to send high volumes of connection requests to a web server, causing \nit to crash. \n Users are tricked into opening a “quarterly report” sent via email that is actually malware; running the \ntool has infected their computers and established connections with an external host. \n An attacker obtains sensitive data and threatens that the details will be released publicly if the"
+    },
+    {
+      "source": "08_Computer_Security_Incident_Handling.pdf",
+      "page": 71,
+      "section": null,
+      "text": "COMPUTER SECURITY INCIDENT HANDLING GUIDE \n61 \nAppendix D—Acronyms \nSelected acronyms used in the publication are defined below. \nCCIPS  \nComputer Crime and Intellectual Property Section  \nCERIAS \nCenter for Education and Research in Information Assurance and Security \nCERT®/CC \nCERT® Coordination Center \nCIO \n \nChief Information Officer \nCIRC  \nComputer Incident Response Capability \nCIRC  \nComputer Incident Response Center \nCIRT  \nComputer Incident Response Team \nCISO  \nChief Information Security Officer \nCSIRC  \nComputer Security Incident Response Capability \nCSIRT  \nComputer Security Incident Response Team \nDDoS  \nDistributed Denial of Service \nDHS \n \nDepartment of Homeland Security \nDNS \n \nDomain Name System \nDoS \n \nDenial of Service \nFAQ \n \nFrequently Asked Questions \nFBI \n \nFederal Bureau of Investigation \nFIPS \n \nFederal Information Processing Standards \nFIRST  \nForum of Incident Response and Security Teams \nFISMA \nFederal Information Security Management Act \nGAO  \nGeneral Accountability Office \nGFIRST \nGovernment Forum of Incident Response and Security Teams \nGRS \n \nGeneral Records Schedule \nHTTP  \nHyperText Transfer Protocol \nIANA  \nInternet Assigned Numbers Authority \nIDPS  \nIntrusion Detection and Prevention System \nIETF  \nInternet"
+    },
+    {
+      "source": "08_Computer_Security_Incident_Handling.pdf",
+      "page": 78,
+      "section": null,
+      "text": "COMPUTER SECURITY INCIDENT HANDLING GUIDE \n68 \nAppendix G—Crisis Handling Steps \nThis is a list of the major steps that should be performed when a technical professional believes that a \nserious incident has occurred and the organization does not have an incident response capability available. \nThis serves as a basic reference of what to do for someone who is faced with a crisis and does not have \ntime to read through this entire document. \n1. Document everything. This effort includes every action that is performed, every piece of evidence, \nand every conversation with users, system owners, and others regarding the incident. \n2. Find a coworker who can provide assistance. Handling the incident will be much easier if two or \nmore people work together. For example, one person can perform actions while the other documents \nthem. \n3. Analyze the evidence to confirm that an incident has occurred. Perform additional research as \nnecessary (e.g., Internet search engines, software documentation) to better understand the evidence. \nReach out to other technical professionals within the organization for additional help. \n4. Notify the appropriate people within the organization. This should include the chief information \nofficer (CIO), the head of information security, and the local security manager."
+    }
+  ],
+  "06_DNS_Deployment_Guide.pdf": [
+    {
+      "source": "06_DNS_Deployment_Guide.pdf",
+      "page": 20,
+      "section": null,
+      "text": "NIST SP 800-81r3  \n \nSecure Domain Name System (DNS) \nMarch 2026 \n \nDeployment Guide \n \n11 \n• Unauthorized configuration change: The platform-level configuration file that enables \nDNS communication could be corrupted or subject to unauthorized modifications due to \ninadequate protections, resulting in disruptions that vary between the breakdown of \ncommunication among DNS hosts to complete failure of the DNS service itself. \nIn this context, securing the platform and host refers to following the relevant best practices for \nsecurely deploying the non-DNS components on which the DNS relies (e.g., securely configuring \nthe operating system that the service is running on, ensuring that the hardware supply chain is \nwell-understood). Like any other network service, DNS requires a large stack of diverse \ncomponents to function, and providing the best practices for securing all of them is outside of \nthe scope of this document.3\n3 Refer to relevant documentation, standards, and best practices for any hardware, firmware, software or network infrastructure that is a \ndependency for a given DNS deployment. \n However, the high-level architectural design of an organization’s \nnetwork infrastructure should be carefully laid out to protect high-criticality elements, including \nDNS services. Because DNS is a core network service"
+    },
+    {
+      "source": "06_DNS_Deployment_Guide.pdf",
+      "page": 47,
+      "section": null,
+      "text": " Institute of Standards and \nTechnology, Gaithersburg, MD), NIST Special Publication (SP) NIST SP 800-52r2. \nhttps://doi.org/10.6028/NIST.SP.800-52r2  \n[39] \nBortzmeyer S (2016) DNS Query Name Minimisation to Improve Privacy. (Internet \nEngineering Task Force (IETF)), IETF Request for Comments (RFC) 7816. \nhttps://doi.org/10.17487/RFC7816 \n[40] \nStJohns M (2007) Automated Updates of DNS Security (DNSSEC) Trust Anchors. (Internet \nEngineering Task Force (IETF)), IETF Request for Comments (RFC) 5011. \nhttps://doi.org/10.17487/RFC5011  \n[41] \nInternet Engineering Task Force (2025) RFC Editor. Available at https://www.rfc-\neditor.org/search/rfc_search_detail.php?title=DNS&page=All"
+    },
+    {
+      "source": "06_DNS_Deployment_Guide.pdf",
+      "page": 25,
+      "section": null,
+      "text": "A) RR [2] of the zone are set too high and \nthe zone file is changed frequently. This error is called zone drift and results in incorrect zone \ndata at the secondary name servers. If the Refresh and Retry fields in the SOA RR are set too \nlow, the secondary server will initiate zone transfers frequently. This error is called zone thrash \nand results in more workload on both the primary and secondary name servers. Such incorrect \ndata or increased workload may result in degradation or the denial of service.  \nThe Refresh value should be determined by the expected rate of change for a zone. Suggested \nvalues usually range from 1200 seconds (20 minutes) to 432000 seconds (12 hours) or even"
+    }
+  ],
+  "12_Security_Planning_Guide.pdf": [
+    {
+      "source": "12_Security_Planning_Guide.pdf",
+      "page": 38,
+      "section": null,
+      "text": "Guide for Developing Security Plans for Federal Information Systems \n \n \nAppendix B: Glossary \n \nCOMMON TERMS AND DEFINITIONS \n \nAccreditation  \n[NIST SP 800-37]  \nThe official management decision given by a senior agency official \nto authorize operation of an information system and to explicitly \naccept the risk to agency operations (including mission, functions, \nimage, or reputation), agency assets, or individuals, based on the \nimplementation of an agreed-upon set of security controls.  \nAccreditation \nBoundary  \n[NIST SP 800-37]  \nAll components of an information system to be accredited by an \nauthorizing official and excludes separately accredited systems, to \nwhich the information system is connected. Synonymous with the \nterm security perimeter defined in CNSS Instruction 4009 and DCID \n6/3.  \nAccrediting \nAuthority  \nSee Authorizing Official.  \nAdequate \nSecurity  \n[OMB Circular A-\n130, Appendix III]  \nSecurity commensurate with the risk and the magnitude of harm \nresulting from the loss, misuse, or unauthorized access to or \nmodification of information.  \nAgency  \nSee Executive Agency.  \nAuthentication  \nVerifying the identity of a user, process, or device, often as a \n"
+    },
+    {
+      "source": "12_Security_Planning_Guide.pdf",
+      "page": 16,
+      "section": null,
+      "text": ".1 System Boundaries \n \nThe process of uniquely assigning information resources9 to an information system \ndefines the security boundary for that system.  Agencies have great flexibility in \ndetermining what constitutes an information system (i.e., major application or general \nsupport system).  If a set of information resources is identified as an information system, \nthe resources should generally be under the same direct management control. Direct \nmanagement control10 does not necessarily imply that there is no intervening \nmanagement.  It is also possible for an information system to contain multiple \nsubsystems.  \n \nA subsystem is a major subdivision or component of an information system consisting of \ninformation, information technology, and personnel that perform one or more specific \nfunctions. Subsystems typically fall under the same management authority and are \nincluded within a single system security plan. Figure 3 depicts a general support system \nwith three subsystems. \n \nIn addition to the consideration of direct management control, it may be helpful for \nagencies to consider if the information resources being identified as an information \nsystem: \n \n• Have the same function or mission objective and essentially the same operating \ncharacteristics and security needs, and \n                                                 \n9 Information resources consist of information and related resources, such as personnel, equipment, funds"
+    },
+    {
+      "source": "12_Security_Planning_Guide.pdf",
+      "page": 24,
+      "section": null,
+      "text": " control \nrefinement.  An agency may choose, for example, to implement the CP-2 (Contingency \nPlan) security control as a master template for a generalized contingency plan for all \nagency information systems with individual information system owners tailoring the \nplan, where appropriate, for system-specific issues. \n \nInformation system owners are responsible for any system-specific issues associated with \nthe implementation of an agency's common security controls.  These issues are identified \nand described in the system security plans for the individual information systems. The \nSAISO, acting on behalf of the CIO, should coordinate with agency officials (e.g., \nfacilities managers, site managers, personnel managers) responsible for the development \nand implementation of the designated common security controls to ensure that the \nrequired controls are put into place, the controls are assessed, and the assessment results \nare shared with the appropriate information system owners. \n \nPartitioning security controls into common security controls and system-specific security \ncontrols can result in significant savings to the agency in control development and \nimplementation costs.  It can also result in a more consistent application of the security \ncontrols across the agency at large.  Moreover, equally significant savings can be realized \nin the security certification and accreditation process.  Rather than"
+    }
+  ],
+  "01_Incident_Response.pdf": [
+    {
+      "source": "01_Incident_Response.pdf",
+      "page": 26,
+      "section": null,
+      "text": " inform the understanding \nof attack vectors, attack surfaces, and \nlateral paths through organizational assets, \namong other factors that contribute to risk. \nN1: See the notes for ID.RA. \nID.RA-06 \nRisk responses are chosen, \nprioritized, planned, tracked, \nand communicated \nHigh \nN1: Risk responses are needed to prevent \nfuture incidents from occurring and existing \nincidents from reoccurring.  \nR1: The organization’s policies, processes, \nand procedures should provide guidance \n(e.g., criteria) for making decisions \nregarding appropriate risk responses in \nvarious situations.  \nN2: The four types of risk responses are 1) \nAccept (accept the risk as is), 2) Mitigate \n(reduce the risk by eliminating the \nvulnerabilities and/or deploying additional \nsecurity controls to reduce vulnerability \nexploitation), 3) Transfer (reduce the risk by \nsharing some of the consequences with \nanother party), and 4) Avoid (ensure that \nthe risk does not occur by eliminating the \nattack surface). \nN3: See [IR8286] for more information on \nrisk responses. \nN4: See the notes for ID.RA. \nID"
+    },
+    {
+      "source": "01_Incident_Response.pdf",
+      "page": 10,
+      "section": null,
+      "text": "NIST SP 800-61r3 \n \nIncident Response Recommendations and \nApril 2025 \n \nConsiderations for Cyber Risk Management \n \n2 \n1. Introduction \nWithin this document, an event is any observable occurrence that involves computing assets, \nincluding physical and virtual platforms, networks, services, and cloud environments. Examples \nof events are user login attempts, the installation of software updates, and an application \nresponding to a transaction request. Many events focus on security or have security \nimplications. Adverse events are any events associated with a negative consequence regardless \nof cause, including natural disasters, power failures, or cybersecurity attacks. This guide \naddresses only adverse cybersecurity events. Additional analysis is often needed to determine \nwhether adverse cybersecurity events indicate that a cybersecurity incident has occurred. \nA cybersecurity incident (or simply incident) is  \n…an occurrence that actually or imminently jeopardizes, without lawful \nauthority, the integrity, confidentiality, or availability of information or \nan information system; or constitutes a violation or imminent threat of \nviolation of law, security policies, security procedures, or acceptable use \npolicies. [FISMA2014]  \nExamples of incidents include an attacker: \n• Employing a botnet to send high volumes of connection"
+    },
+    {
+      "source": "01_Incident_Response.pdf",
+      "page": 21,
+      "section": null,
+      "text": "NIST SP 800-61r3 \n \nIncident Response Recommendations and \nApril 2025 \n \nConsiderations for Cyber Risk Management \n \n13 \nCSF Element \nCSF Element Description \nPriority \nRecommendations, Considerations, Notes \nmaking on when to escalate or elevate \nincident response activities. \nGV.RM-07 \nStrategic opportunities (i.e., \npositive risks) are characterized \nand are included in \norganizational cybersecurity risk \ndiscussions \nLow \n \nGV.RR (Roles, \nResponsibilities, \nand Authorities) \nCybersecurity roles, \nresponsibilities, and authorities \nto foster accountability, \nperformance assessment, and \ncontinuous improvement are \nestablished and communicated \nMedium \nR1: Cybersecurity roles, responsibilities, \nand authorities should include incident \nresponse. \nGV.RR-01 \nOrganizational leadership is \nresponsible and accountable for \ncybersecurity risk and fosters a \nculture that is risk-aware, \nethical, and continually \nimproving \nMedium \nR1: See the recommendation for GV.RR. \nGV.RR-02 \nRoles, responsibilities, and \nauthorities related to \ncybersecurity risk management \nare established, communicated, \nunderstood, and enforced \nMedium"
+    }
+  ],
+  "02_Zero_Trust_Architecture.pdf": [
+    {
+      "source": "02_Zero_Trust_Architecture.pdf",
+      "page": 29,
+      "section": null,
+      "text": "and PEPs) that subjects interact with when \ncommunicating. Analysis of subject behavior can be used to provide a model of \nacceptable use, and deviations from this behavior could trigger additional authentication \nchecks or resource request denials. \nThe two factors are not always dependent on each other. It is possible to have a TA that assigns a \nconfidence level to every subject and/or device and still considers every access request \nindependently (i.e., singular). However, contextual, score-based TAs would provide the ability to \noffer more dynamic and granular access control, since the score provides a current confidence \nlevel for the requesting account and adapts to changing factors more quickly than static policies \nmodified by human administrators.  \nIdeally, a ZTA trust algorithm should be contextual, but this may not always be possible with the \ninfrastructure components available to the enterprise. A contextual TA can mitigate threats \nwhere an attacker stays close to a “normal” set of access requests for a compromised subject \naccount or insider attack. It is important to balance security, usability, and cost-effectiveness \nwhen defining and implementing trust algorithms. Continually prompting a subject for \nreauthentication against behavior that is consistent with historical trends and norms for their \nmission function and role"
+    },
+    {
+      "source": "02_Zero_Trust_Architecture.pdf",
+      "page": 31,
+      "section": null,
+      "text": " to access enterprise resources without \nneeding to traverse enterprise network infrastructure first. For example, a remote \nsubject should not be required to use a link back to the enterprise network (i.e., virtual \nprivate network [VPN]) to access services utilized by the enterprise and hosted by a \npublic cloud provider (e.g., email). \n9. The infrastructure used to support the ZTA access decision process should be made \nscalable to account for changes in process load. The PE(s), PA(s), and PEPs used in a \nZTA become the key components in any business process. Delay or inability to reach a \nPEP (or inability of the PEPs to reach the PA/PE) negatively impacts the ability to \nperform the workflow. An enterprise implementing a ZTA needs to provision the \ncomponents for the expected workload or be able to rapidly scale the infrastructure to \nhandle increased usage when needed. \n10. Enterprise assets may not be able to reach certain PEPs due to policy or observable \nfactors. For example, there may be a policy stating that mobile assets may not be able to \nreach certain resources if the requesting asset is located outside of the enterprise’s home \ncountry. These factors could be based on location (ge"
+    },
+    {
+      "source": "02_Zero_Trust_Architecture.pdf",
+      "page": 18,
+      "section": null,
+      "text": " approval is \ncountermanded), the PA signals to the PEP to shut down the connection. Some \nimplementations may treat the PE and PA as a single service; here, it is divided into its"
+    }
+  ],
+  "17_Cybersecurity_Framework.pdf": [
+    {
+      "source": "17_Cybersecurity_Framework.pdf",
+      "page": 27,
+      "section": null,
+      "text": "’ \nintegrity and provenance are preserved \no RS.AN-07: Incident data and metadata are collected, and their integrity and provenance \nare preserved \no RS.AN-08: An incident’s magnitude is estimated and validated \n• Incident Response Reporting and Communication (RS.CO): Response activities are \ncoordinated with internal and external stakeholders as required by laws, regulations, or \npolicies \no RS.CO-02: Internal and external stakeholders are notified of incidents \no RS.CO-03: Information is shared with designated internal and external stakeholders \n• Incident Mitigation (RS.MI): Activities are performed to prevent expansion of an event and \nmitigate its effects \no RS.MI-01: Incidents are contained \no RS.MI-02: Incidents are eradicated \n \nRECOVER (RC): Assets and operations affected by a cybersecurity incident are restored \n• Incident Recovery Plan Execution (RC.RP): Restoration activities are performed to ensure \noperational availability of systems and services affected by cybersecurity incidents \no RC.RP-01: The recovery portion of the incident response plan is executed once initiated \nfrom the incident response process"
+    },
+    {
+      "source": "17_Cybersecurity_Framework.pdf",
+      "page": 22,
+      "section": null,
+      "text": " is communicated and enforced \no GV.PO-02: Policy for managing cybersecurity risks is reviewed, updated, communicated, \nand enforced to reflect changes in requirements, threats, technology, and \norganizational mission \n• Oversight (GV.OV): Results of organization-wide cybersecurity risk management activities \nand performance are used to inform, improve, and adjust the risk management strategy \no GV.OV-01: Cybersecurity risk management strategy outcomes are reviewed to inform \nand adjust strategy and direction \no GV.OV-02: The cybersecurity risk management strategy is reviewed and adjusted to \nensure coverage of organizational requirements and risks \no GV.OV-03: Organizational cybersecurity risk management performance is evaluated and \nreviewed for adjustments needed \n• Cybersecurity Supply Chain Risk Management (GV.SC): Cyber supply chain risk \nmanagement processes are identified, established, managed, monitored, and improved by \norganizational stakeholders \no GV.SC-01: A cybersecurity supply chain risk management program, strategy, objectives, \npolicies, and processes are established and agreed to by organizational stakeholders \no GV.SC-02: Cybersecurity roles and responsibilities for suppliers, customers, and partners \nare established, communicated, and coordinated internally and externally \no GV.SC-03: Cybersecurity supply chain risk"
+    },
+    {
+      "source": "17_Cybersecurity_Framework.pdf",
+      "page": 18,
+      "section": null,
+      "text": " exposure to cybersecurity risk throughout supply \nchains and developing appropriate response strategies, policies, processes, and \nprocedures. The Subcategories within the CSF C-SCRM Category [GV.SC] provide a \nconnection between outcomes that focus purely on cybersecurity and those that focus"
+    }
+  ],
+  "15_IT_Security_Engineering_Principles.pdf": [
+    {
+      "source": "15_IT_Security_Engineering_Principles.pdf",
+      "page": 19,
+      "section": null,
+      "text": "Principle 14 (formerly 21). Design security to allow for regular adoption of new technology, \nincluding a secure and logical technology upgrade process. \n \nInitiation \nDevel/Acquis \nImplement \nOper/Maint \nDisposal \nApplicability \n \n9• \n• \n9• \nDiscussion: As mission and business processes and the threat environment change, security \nrequirements and technical protection methods must be updated.  IT-related risks to the \nmission/business vary over time and undergo periodic assessment.  Periodic assessment should \nbe performed to enable system designers and managers to make informed risk management \ndecisions on whether to accept or mitigate identified risks with changes or updates to the security \ncapability. The lack of timely identification through consistent security solution re-evaluation \nand correction of evolving, applicable IT vulnerabilities results in false trust and increased risk. \nEach security mechanism should be able to support migration to new technology or upgrade of \nnew features without requiring an entire system redesign.  The security design should be \nmodular so that individual parts of the security design can be upgraded without the requirement \nto modify the entire system. \nPrinciple 15 (formerly 27). Strive for operational ease of use. \n \nInitiation \nDevel/Acquis \nImplement"
+    },
+    {
+      "source": "15_IT_Security_Engineering_Principles.pdf",
+      "page": 10,
+      "section": null,
+      "text": " to support and guide these many efforts, several private and public organizations have \ndeveloped a number of explicit and implicit information system security principles.  These \nsecurity principles, in turn, have the potential to become common fundamentals for users, \ndesigners, and engineers to consider in designing information system security programs. \nThis document seeks to compile and present many of these security principles into one, easy-to­\nuse document for those concerned with information system security.  In contrast to other \norganization-level efforts, the principles presented in this document are structured around a \nsystem-level, engineering approach. \n2.1 \nGenerally Accepted Principles and Practices for Securing Information Technology \nSystems (SP 800-14) \nSP 800-14 (available at http://csrc.nist.gov/publications/nistpubs/index.html) provides a \nfoundation upon which organizations can establish and review information technology security \nprograms.  The eight Generally Accepted System Security Principles in SP 800-14 are designed \nto provide the public or private sector audience with an organization-level perspective when \ncreating new systems, practices, or policies.  \nWhile derived primarily from concepts found in the eight principles and 14 practices identified \nin the SP 800-14, the EP-ITS principles"
+    },
+    {
+      "source": "15_IT_Security_Engineering_Principles.pdf",
+      "page": 12,
+      "section": null,
+      "text": "  As technology improves and security techniques are refined, additions, deletions, \nand refinement of these security principles will be required. \nEach principle has two components.  The first is a table that indicates where the principle should \nbe applied during the system life-cycle.  The second is an explanatory narrative further \namplifying the principle.  \nThe five life-cycle planning phases used are defined in the Generally Accepted Principles and \nPractices for Securing Information Technology Systems, SP 800-14: \n Initiation Phase \n Development/Acquisition Phase \n Implementation Phase \n Operation/Maintenance Phase \n Disposal Phase. \nIn an effort to associate each principle with the relevant life-cycle planning phase(s), a table \nsimilar to the example table below, Table 3-1, has been developed for each principle.  The table \nidentifies each life-cycle phase, and “check marks” are used to indicate if the principle should be \nconsidered or applied during the specified phase. One check “9” signifies the principle can be \nused to support the life-cycle phase, and two checks “99” signifies the principle is key to \nsuccessful completion of the life-cycle phase. \nTable 3-1 Example"
+    }
+  ]
+}

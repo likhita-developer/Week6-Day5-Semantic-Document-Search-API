@@ -1,0 +1,36 @@
+{
+    "project": "Week 6 Day 5 - Retrieval Evaluation",
+    "evaluation_queries": 20,
+    "experiments": [
+        {
+            "configuration": "A - Baseline",
+            "chunk_size": 256,
+            "overlap": 32,
+            "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+            "total_chunks": 6788,
+            "hit_rate_at_1": 0.4,
+            "hit_rate_at_3": 0.65,
+            "hit_rate_at_5": 0.7,
+            "mrr": 0.52125
+        },
+        {
+            "configuration": "B - Experiment",
+            "chunk_size": 128,
+            "overlap": 32,
+            "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+            "total_chunks": 14353,
+            "hit_rate_at_1": 0.35,
+            "hit_rate_at_3": 0.6,
+            "hit_rate_at_5": 0.7,
+            "mrr": 0.4727380952380952
+        }
+    ],
+    "winner": "Configuration A - 256-token chunks",
+    "conclusion": "The 256-token baseline achieved better Hit Rate@1, Hit Rate@3, and MRR@20. Both configurations tied at Hit Rate@5.",
+    "limitations": [
+        "Only 20 evaluation queries were used.",
+        "Correctness requires an exact source and page match.",
+        "Page-number alignment should be validated.",
+        "MRR uses a ranking depth of 20."
+    ]
+}

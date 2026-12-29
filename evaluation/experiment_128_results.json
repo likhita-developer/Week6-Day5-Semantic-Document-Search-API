@@ -1,0 +1,2978 @@
+{
+    "configuration": {
+        "model": "sentence-transformers/all-MiniLM-L6-v2",
+        "chunk_size": 128,
+        "chunk_overlap": 32,
+        "total_chunks": 14353
+    },
+    "metrics": {
+        "total_queries": 20,
+        "hit_rate_at_1": 0.35,
+        "hit_rate_at_3": 0.6,
+        "hit_rate_at_5": 0.7,
+        "mrr": 0.4727380952380952,
+        "mrr_ranking_depth": 20
+    },
+    "query_results": [
+        {
+            "query": "What information can security logs provide for detecting attacks, fraud, and inappropriate usage?",
+            "expected_source": "09_Computer_Security_Log_Management.pdf",
+            "expected_page": 20,
+            "first_correct_rank": null,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 15,
+                    "score": 0.8247856780929917,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 21,
+                    "score": 0.7832873819304518,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 15,
+                    "score": 0.7769538048483702,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 21,
+                    "score": 0.7760971621446681,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 9,
+                    "score": 0.7732365888900468,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 41,
+                    "score": 0.7631916283406258,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 15,
+                    "score": 0.759249921292072,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 9,
+                    "score": 0.7535262343181792,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 43,
+                    "score": 0.7528769610934107,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 53,
+                    "score": 0.7253046844891469,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 15,
+                    "score": 0.7241004752390587,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 25,
+                    "score": 0.7184995200485356,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 46,
+                    "score": 0.7142149755429554,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 25,
+                    "score": 0.7114729508520267,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 25,
+                    "score": 0.7099122917497549,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 59,
+                    "score": 0.7081776739234645,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 56,
+                    "score": 0.7028551948893402,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 18,
+                    "score": 0.6979793729842646,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 9,
+                    "score": 0.6976557536550729,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 25,
+                    "score": 0.6936106346194413,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "How do SIEM agents collect, filter, normalize, and transfer log data to a centralized server?",
+            "expected_source": "09_Computer_Security_Log_Management.pdf",
+            "expected_page": 38,
+            "first_correct_rank": 3,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.8902897844908298,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.8489112811778732,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 38,
+                    "score": 0.8281181119903903,
+                    "correct": true
+                },
+                {
+                    "rank": 4,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 38,
+                    "score": 0.7559706636510007,
+                    "correct": true
+                },
+                {
+                    "rank": 5,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.7476728745160228,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.7452207095260982,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 36,
+                    "score": 0.7296801701642603,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 36,
+                    "score": 0.7266580779944751,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 36,
+                    "score": 0.7084004890498447,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.7024431446321826,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.6931887873616054,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 91,
+                    "score": 0.6717965864952615,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 38,
+                    "score": 0.6713930203121257,
+                    "correct": true
+                },
+                {
+                    "rank": 14,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 37,
+                    "score": 0.6562172086147786,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 35,
+                    "score": 0.6160129596790174,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 37,
+                    "score": 0.6097395798524904,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 103,
+                    "score": 0.6088194853087421,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 37,
+                    "score": 0.6059718667978562,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 36,
+                    "score": 0.5978245660212562,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 41,
+                    "score": 0.5914892106128007,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What is dual authorization and how is it used to restrict privileged functions?",
+            "expected_source": "03_Security_Privacy_Controls.pdf",
+            "expected_page": 50,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 50,
+                    "score": 0.7095709190602713,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 203,
+                    "score": 0.6604749290781571,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 129,
+                    "score": 0.6475262285618705,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 102,
+                    "score": 0.623006756364544,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 102,
+                    "score": 0.6053231957061709,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 117,
+                    "score": 0.6040031146876572,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 65,
+                    "score": 0.6011977831877504,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 53,
+                    "score": 0.5979095101669479,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 154,
+                    "score": 0.5958866160313518,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 439,
+                    "score": 0.5890406584561201,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 50,
+                    "score": 0.586641553604816,
+                    "correct": true
+                },
+                {
+                    "rank": 12,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 52,
+                    "score": 0.5824246974842987,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 102,
+                    "score": 0.5806188691680854,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 64,
+                    "score": 0.5756064082996017,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 461,
+                    "score": 0.5666775232491724,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 163,
+                    "score": 0.5665860308058789,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 117,
+                    "score": 0.5657167537862076,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 64,
+                    "score": 0.5638353271133172,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 92,
+                    "score": 0.5636893678740442,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 65,
+                    "score": 0.5606980565397905,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "Why should external service providers be monitored for compliance with personnel security requirements?",
+            "expected_source": "03_Security_Privacy_Controls.pdf",
+            "expected_page": 254,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 254,
+                    "score": 0.739038082024048,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 298,
+                    "score": 0.6655176115327909,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 41,
+                    "score": 0.6293876842709585,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 18,
+                    "score": 0.6108687790379984,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 80,
+                    "score": 0.6085697921922304,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 54,
+                    "score": 0.606999899395773,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 38,
+                    "score": 0.6032662894773035,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 299,
+                    "score": 0.6017034141001465,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 370,
+                    "score": 0.6010111732484917,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 299,
+                    "score": 0.598013631801502,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 179,
+                    "score": 0.5948988482295055,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 369,
+                    "score": 0.5940786467738215,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 298,
+                    "score": 0.5939204019718427,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 298,
+                    "score": 0.588091407714059,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 81,
+                    "score": 0.5862235686480544,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 430,
+                    "score": 0.5848813476823713,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 81,
+                    "score": 0.5841988872541564,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 122,
+                    "score": 0.581866191007163,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "02_Zero_Trust_Architecture.pdf",
+                    "page": 19,
+                    "score": 0.5793642791527448,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 179,
+                    "score": 0.5769221784498437,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "Why should legal and privacy experts review an organization's email security policy?",
+            "expected_source": "05_Electronic_Mail_Security.pdf",
+            "expected_page": 62,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 62,
+                    "score": 0.72460900564717,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 61,
+                    "score": 0.7074638365125048,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 43,
+                    "score": 0.654581293670718,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 1,
+                    "score": 0.6510933897975617,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 10,
+                    "score": 0.6224165334054361,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 60,
+                    "score": 0.6208666611519436,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 15,
+                    "score": 0.61213262621382,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 10,
+                    "score": 0.6100095730250379,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 61,
+                    "score": 0.6099041844233318,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 16,
+                    "score": 0.6040654800083493,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 36,
+                    "score": 0.6037867011690378,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 11,
+                    "score": 0.6026841921174118,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 93,
+                    "score": 0.6009236661207389,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 15,
+                    "score": 0.5971892049772889,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 36,
+                    "score": 0.5932089396625613,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 241,
+                    "score": 0.5912259164951357,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 16,
+                    "score": 0.5871052250970926,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 119,
+                    "score": 0.5812935854074086,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 2,
+                    "score": 0.579808751074159,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 32,
+                    "score": 0.5760988084857512,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What security settings should be configured in email client applications to prevent spam and phishing?",
+            "expected_source": "05_Electronic_Mail_Security.pdf",
+            "expected_page": 12,
+            "first_correct_rank": 3,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 130,
+                    "score": 0.7192509907896505,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 10,
+                    "score": 0.7086011505463439,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 12,
+                    "score": 0.699678386454559,
+                    "correct": true
+                },
+                {
+                    "rank": 4,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 81,
+                    "score": 0.696865848807772,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 51,
+                    "score": 0.6965899831768461,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 15,
+                    "score": 0.6847326986081131,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 55,
+                    "score": 0.6818953705363094,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 128,
+                    "score": 0.6770795035169968,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 12,
+                    "score": 0.6757699085377145,
+                    "correct": true
+                },
+                {
+                    "rank": 10,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 81,
+                    "score": 0.6749925616565756,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 55,
+                    "score": 0.6712063562228383,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 130,
+                    "score": 0.6699333731684827,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 10,
+                    "score": 0.6639401705746046,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 67,
+                    "score": 0.6619018838448836,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 87,
+                    "score": 0.6604930360626033,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 83,
+                    "score": 0.6598536297367673,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 87,
+                    "score": 0.6596776589687839,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 81,
+                    "score": 0.6561573489134405,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 86,
+                    "score": 0.6549913801255822,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 66,
+                    "score": 0.6543608161197542,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What are the advantages of application layer firewalls?",
+            "expected_source": "04_Public_Web_Server_Security.pdf",
+            "expected_page": 93,
+            "first_correct_rank": 3,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 75,
+                    "score": 0.8301518703139088,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 75,
+                    "score": 0.7823692623217633,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 93,
+                    "score": 0.774183383922722,
+                    "correct": true
+                },
+                {
+                    "rank": 4,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 93,
+                    "score": 0.7230423892258483,
+                    "correct": true
+                },
+                {
+                    "rank": 5,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 93,
+                    "score": 0.7198848611128286,
+                    "correct": true
+                },
+                {
+                    "rank": 6,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 75,
+                    "score": 0.7105164355339211,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 93,
+                    "score": 0.6802332707782794,
+                    "correct": true
+                },
+                {
+                    "rank": 8,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 74,
+                    "score": 0.6095903516431322,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 75,
+                    "score": 0.6059563833812569,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 92,
+                    "score": 0.6042360967502264,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 74,
+                    "score": 0.5953240626162055,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 88,
+                    "score": 0.5913031570801026,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 74,
+                    "score": 0.5875447637719491,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 92,
+                    "score": 0.581059023930518,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 92,
+                    "score": 0.578821449315623,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 140,
+                    "score": 0.5773669917614301,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 92,
+                    "score": 0.574055381420133,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 74,
+                    "score": 0.5698939742624494,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 74,
+                    "score": 0.5646713366134317,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 89,
+                    "score": 0.5629932583337868,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "How does a DMZ protect an organization's internal network when hosting a public web server?",
+            "expected_source": "04_Public_Web_Server_Security.pdf",
+            "expected_page": 88,
+            "first_correct_rank": 3,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 90,
+                    "score": 0.8328661014341048,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 90,
+                    "score": 0.8324401598270631,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 88,
+                    "score": 0.812235805405418,
+                    "correct": true
+                },
+                {
+                    "rank": 4,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 87,
+                    "score": 0.7592146971721248,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 89,
+                    "score": 0.7241146884230215,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 89,
+                    "score": 0.6942886755965432,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 87,
+                    "score": 0.6903247650438296,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 69,
+                    "score": 0.6808745346510076,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 99,
+                    "score": 0.671924152424137,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 324,
+                    "score": 0.6708724073153389,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 79,
+                    "score": 0.6465250924480725,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 70,
+                    "score": 0.645563825642905,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 72,
+                    "score": 0.6425736543967637,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 88,
+                    "score": 0.6303430686548477,
+                    "correct": true
+                },
+                {
+                    "rank": 15,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 88,
+                    "score": 0.6282056123213577,
+                    "correct": true
+                },
+                {
+                    "rank": 16,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 70,
+                    "score": 0.6265189759433822,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 88,
+                    "score": 0.6263435692809023,
+                    "correct": true
+                },
+                {
+                    "rank": 18,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 72,
+                    "score": 0.6183145437500651,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 134,
+                    "score": 0.6175545787900152,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "04_Public_Web_Server_Security.pdf",
+                    "page": 89,
+                    "score": 0.6128721302051211,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What organizational assumptions and risk tolerances form the foundation of a risk management strategy?",
+            "expected_source": "11_Risk_Assessment_Guide.pdf",
+            "expected_page": 25,
+            "first_correct_rank": 14,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 23,
+                    "score": 0.797419664603584,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 34,
+                    "score": 0.7957963751246677,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 86,
+                    "score": 0.7954542638178398,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 11,
+                    "score": 0.7830338857596679,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 38,
+                    "score": 0.7738561004459243,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 35,
+                    "score": 0.7680534735141746,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 86,
+                    "score": 0.7679033241504593,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 23,
+                    "score": 0.7657493748561824,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 22,
+                    "score": 0.7657416424084424,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 15,
+                    "score": 0.7632813296188221,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 42,
+                    "score": 0.762666435126526,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 23,
+                    "score": 0.7558853716607998,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 46,
+                    "score": 0.7510380329081223,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 25,
+                    "score": 0.7488792738755019,
+                    "correct": true
+                },
+                {
+                    "rank": 15,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 43,
+                    "score": 0.7462926705114141,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 24,
+                    "score": 0.7430882717665052,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 15,
+                    "score": 0.7410058250561882,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 23,
+                    "score": 0.7398020293322628,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 38,
+                    "score": 0.7385301628770304,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 24,
+                    "score": 0.7356350165100274,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What information is documented when assessing adversarial and non-adversarial threat events?",
+            "expected_source": "11_Risk_Assessment_Guide.pdf",
+            "expected_page": 45,
+            "first_correct_rank": 10,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 69,
+                    "score": 0.7581888820299806,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 39,
+                    "score": 0.7537543442669811,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 19,
+                    "score": 0.7379711493821464,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 94,
+                    "score": 0.7328000374403352,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 39,
+                    "score": 0.7312551722177772,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 35,
+                    "score": 0.7309503799532336,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 35,
+                    "score": 0.7301477563060196,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 39,
+                    "score": 0.7223044434167357,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 65,
+                    "score": 0.7173359571258329,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 45,
+                    "score": 0.7110908432015792,
+                    "correct": true
+                },
+                {
+                    "rank": 11,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 42,
+                    "score": 0.7003832008581106,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 39,
+                    "score": 0.6981861190305454,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 39,
+                    "score": 0.6948602830082898,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 69,
+                    "score": 0.6933276259554841,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 39,
+                    "score": 0.691339245554317,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 43,
+                    "score": 0.6889263314947892,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 20,
+                    "score": 0.6855712111024364,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 43,
+                    "score": 0.6839219882548269,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 40,
+                    "score": 0.6784082672589913,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 40,
+                    "score": 0.6780196502414322,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What are the responsibilities of a chief information officer in information security risk management?",
+            "expected_source": "16_Managing_Information_Security_Risk.pdf",
+            "expected_page": 74,
+            "first_correct_rank": 2,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 134,
+                    "score": 0.8261421846346607,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 74,
+                    "score": 0.7910355773790401,
+                    "correct": true
+                },
+                {
+                    "rank": 3,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 74,
+                    "score": 0.7798728984870227,
+                    "correct": true
+                },
+                {
+                    "rank": 4,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 12,
+                    "score": 0.7765253589460006,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 134,
+                    "score": 0.7654638945307696,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 112,
+                    "score": 0.7595657593963008,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 141,
+                    "score": 0.7593935566734792,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 24,
+                    "score": 0.7535684994370313,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 24,
+                    "score": 0.7529796313890966,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 23,
+                    "score": 0.7397428980778264,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 24,
+                    "score": 0.7387807736094502,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 74,
+                    "score": 0.738712373733651,
+                    "correct": true
+                },
+                {
+                    "rank": 13,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 75,
+                    "score": 0.7336928212573125,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 141,
+                    "score": 0.7334930745526095,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 75,
+                    "score": 0.7333977147360298,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 445,
+                    "score": 0.7320300287838164,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 39,
+                    "score": 0.731944160144936,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 11,
+                    "score": 0.7317723776746586,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 11,
+                    "score": 0.7307028399909639,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 48,
+                    "score": 0.7286357043424965,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "How does the risk response process communicate decisions and handle remaining residual risk?",
+            "expected_source": "16_Managing_Information_Security_Risk.pdf",
+            "expected_page": 50,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 50,
+                    "score": 0.7433859372446925,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 91,
+                    "score": 0.7344984793868273,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 53,
+                    "score": 0.7050085082598425,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 53,
+                    "score": 0.7012942515020044,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 53,
+                    "score": 0.6991100900884741,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 53,
+                    "score": 0.689049543521773,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 85,
+                    "score": 0.685290931279308,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 91,
+                    "score": 0.6761468938605977,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 44,
+                    "score": 0.6699915272063336,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 91,
+                    "score": 0.666089059492526,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 51,
+                    "score": 0.6618064753062616,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 273,
+                    "score": 0.6508355141713341,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 53,
+                    "score": 0.6477076119470918,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 90,
+                    "score": 0.6467566245530789,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 14,
+                    "score": 0.6433011250951483,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 17,
+                    "score": 0.6429694671405581,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 16,
+                    "score": 0.6414283618399591,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 51,
+                    "score": 0.6413213043234123,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 47,
+                    "score": 0.6411997532251967,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 53,
+                    "score": 0.6399617113672825,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What are the different contingency plan templates for low, moderate, and high impact information systems?",
+            "expected_source": "10_Contingency_Planning_Guide.pdf",
+            "expected_page": 73,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 73,
+                    "score": 0.8039713038396256,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 87,
+                    "score": 0.7618605510077664,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 73,
+                    "score": 0.7494165783655012,
+                    "correct": true
+                },
+                {
+                    "rank": 4,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 103,
+                    "score": 0.7464703596382649,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 21,
+                    "score": 0.7365513594980635,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 27,
+                    "score": 0.7317651844501762,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 131,
+                    "score": 0.7272565479777938,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 132,
+                    "score": 0.7217024855086762,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 144,
+                    "score": 0.7209348549034598,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 26,
+                    "score": 0.7171624816650163,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 125,
+                    "score": 0.7138168711424802,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 407,
+                    "score": 0.71215988877823,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 7,
+                    "score": 0.7063257436918458,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 13,
+                    "score": 0.7034217457745512,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 119,
+                    "score": 0.7031622555699917,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 134,
+                    "score": 0.7021311512387245,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 13,
+                    "score": 0.7019947007033318,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 123,
+                    "score": 0.6991989861702718,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 16,
+                    "score": 0.6984884723907128,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 118,
+                    "score": 0.697794943153002,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What is a tabletop exercise in contingency planning?",
+            "expected_source": "10_Contingency_Planning_Guide.pdf",
+            "expected_page": 43,
+            "first_correct_rank": 5,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 133,
+                    "score": 0.5963904803694224,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 146,
+                    "score": 0.5941219707562901,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 134,
+                    "score": 0.5823981528474146,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 133,
+                    "score": 0.5785749293906903,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 43,
+                    "score": 0.5747561964332709,
+                    "correct": true
+                },
+                {
+                    "rank": 6,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 147,
+                    "score": 0.5722178060452112,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 86,
+                    "score": 0.5716781977651202,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 147,
+                    "score": 0.5677322399357054,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 131,
+                    "score": 0.5619225054119474,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 43,
+                    "score": 0.5514904988291941,
+                    "correct": true
+                },
+                {
+                    "rank": 11,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 140,
+                    "score": 0.5511396855669711,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 146,
+                    "score": 0.5455162136123051,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 18,
+                    "score": 0.5439791684255189,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 21,
+                    "score": 0.5383847976444295,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 43,
+                    "score": 0.5324120886497968,
+                    "correct": true
+                },
+                {
+                    "rank": 16,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 142,
+                    "score": 0.5311346407593651,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 21,
+                    "score": 0.5302081070150775,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 71,
+                    "score": 0.5271521453618253,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 134,
+                    "score": 0.5210182168887361,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "10_Contingency_Planning_Guide.pdf",
+                    "page": 18,
+                    "score": 0.5174476920031412,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "How can an attacker exploit XML schema poisoning in web services?",
+            "expected_source": "13_Secure_Web_Services.pdf",
+            "expected_page": 99,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 99,
+                    "score": 0.8391269471144341,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 67,
+                    "score": 0.7745335999697869,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 102,
+                    "score": 0.7170120070072818,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 104,
+                    "score": 0.7111074682693906,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 88,
+                    "score": 0.705476397739434,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 91,
+                    "score": 0.7044665335837028,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 102,
+                    "score": 0.6873820897278593,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 63,
+                    "score": 0.6665535262822722,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 88,
+                    "score": 0.6650100764592779,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 91,
+                    "score": 0.6537242951481352,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 99,
+                    "score": 0.6435708229337331,
+                    "correct": true
+                },
+                {
+                    "rank": 12,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 104,
+                    "score": 0.641043563974073,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 105,
+                    "score": 0.630892677893635,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 67,
+                    "score": 0.6111213966473749,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 67,
+                    "score": 0.6045547282050687,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 88,
+                    "score": 0.6043357510055389,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 63,
+                    "score": 0.5959149013728782,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 103,
+                    "score": 0.5953173717246927,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 63,
+                    "score": 0.5877773868528225,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 98,
+                    "score": 0.585023128269073,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "How does policy-based access control enforce environment-level security policies?",
+            "expected_source": "13_Secure_Web_Services.pdf",
+            "expected_page": 51,
+            "first_correct_rank": 4,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "02_Zero_Trust_Architecture.pdf",
+                    "page": 19,
+                    "score": 0.6792976791685726,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 51,
+                    "score": 0.6732384783818176,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 50,
+                    "score": 0.6693277894031351,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 51,
+                    "score": 0.6683729552535206,
+                    "correct": true
+                },
+                {
+                    "rank": 5,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 54,
+                    "score": 0.6683277940659664,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 41,
+                    "score": 0.6486765151853717,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 42,
+                    "score": 0.6484465717875707,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 45,
+                    "score": 0.6463151090075682,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 84,
+                    "score": 0.6455426728179191,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 42,
+                    "score": 0.6409297522236456,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "02_Zero_Trust_Architecture.pdf",
+                    "page": 15,
+                    "score": 0.6357466294894552,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 69,
+                    "score": 0.6356568929538431,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 36,
+                    "score": 0.6339909092840692,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "13_Secure_Web_Services.pdf",
+                    "page": 110,
+                    "score": 0.6278614384712551,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 50,
+                    "score": 0.6204936287937723,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 42,
+                    "score": 0.6190572022541373,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 45,
+                    "score": 0.6177899323671561,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 41,
+                    "score": 0.6153059129930147,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 55,
+                    "score": 0.6149400231251531,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 51,
+                    "score": 0.6146058432774157,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What is the difference between system-specific, hybrid, and common security controls?",
+            "expected_source": "07_Introduction_Information_Security.pdf",
+            "expected_page": 26,
+            "first_correct_rank": null,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 72,
+                    "score": 0.8075356359441617,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 24,
+                    "score": 0.7166811019324252,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 39,
+                    "score": 0.7120988292954824,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 39,
+                    "score": 0.7051650159201882,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 73,
+                    "score": 0.686960172773222,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 39,
+                    "score": 0.682902852825384,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 39,
+                    "score": 0.6676612864571299,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 63,
+                    "score": 0.6628840770151447,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 136,
+                    "score": 0.6569057717384718,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 78,
+                    "score": 0.6503236546049018,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 39,
+                    "score": 0.6448687245327897,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 158,
+                    "score": 0.634392123168368,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 38,
+                    "score": 0.6339694270842072,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 24,
+                    "score": 0.6293557604970835,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 113,
+                    "score": 0.6255941208128541,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 16,
+                    "score": 0.6253983567049199,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 448,
+                    "score": 0.6210863410981222,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 69,
+                    "score": 0.6195191464662779,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 425,
+                    "score": 0.6092306489101947,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 39,
+                    "score": 0.6053724981954745,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "How does an information security program coordinate the allocation of security controls?",
+            "expected_source": "07_Introduction_Information_Security.pdf",
+            "expected_page": 26,
+            "first_correct_rank": null,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 231,
+                    "score": 0.7054625499119613,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 230,
+                    "score": 0.6871850531210716,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 231,
+                    "score": 0.6807370982681561,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 226,
+                    "score": 0.6779798091484381,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 68,
+                    "score": 0.6667072797167706,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 16,
+                    "score": 0.6577180065797322,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 72,
+                    "score": 0.647966507913674,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 37,
+                    "score": 0.6478698200903156,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 109,
+                    "score": 0.6470521712223017,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 38,
+                    "score": 0.6460045087695285,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 32,
+                    "score": 0.6453455224858271,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 42,
+                    "score": 0.6453165825047797,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 63,
+                    "score": 0.6421559382005573,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "12_Security_Planning_Guide.pdf",
+                    "page": 24,
+                    "score": 0.6417647435672571,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 11,
+                    "score": 0.641704206882526,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 230,
+                    "score": 0.6404963432898864,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 31,
+                    "score": 0.6379738743664277,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 69,
+                    "score": 0.6366599081724643,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 61,
+                    "score": 0.6363366791620255,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 78,
+                    "score": 0.6354405571872739,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What are examples of observable system and network events and adverse security events?",
+            "expected_source": "08_Computer_Security_Incident_Handling.pdf",
+            "expected_page": 16,
+            "first_correct_rank": 1,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 16,
+                    "score": 0.6401609731276745,
+                    "correct": true
+                },
+                {
+                    "rank": 2,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 16,
+                    "score": 0.6393695843677456,
+                    "correct": true
+                },
+                {
+                    "rank": 3,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 10,
+                    "score": 0.5924331089319336,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "17_Cybersecurity_Framework.pdf",
+                    "page": 26,
+                    "score": 0.5880348557880564,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 39,
+                    "score": 0.5823185301659052,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 19,
+                    "score": 0.5820804623363593,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "14_Risk_Management_Framework.pdf",
+                    "page": 172,
+                    "score": 0.5817515304083141,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 323,
+                    "score": 0.5745616945581213,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 10,
+                    "score": 0.574422311594645,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 17,
+                    "score": 0.5735978617709812,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 36,
+                    "score": 0.5708296792315453,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "16_Managing_Information_Security_Risk.pdf",
+                    "page": 67,
+                    "score": 0.5636136587124128,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 38,
+                    "score": 0.5618383831278663,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "11_Risk_Assessment_Guide.pdf",
+                    "page": 75,
+                    "score": 0.5606237696083394,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 33,
+                    "score": 0.5605238019486476,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 36,
+                    "score": 0.5604047748986246,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "07_Introduction_Information_Security.pdf",
+                    "page": 74,
+                    "score": 0.5587479994553072,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "05_Electronic_Mail_Security.pdf",
+                    "page": 78,
+                    "score": 0.5542534129769743,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "09_Computer_Security_Log_Management.pdf",
+                    "page": 18,
+                    "score": 0.5525843955515248,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 10,
+                    "score": 0.5523098814962986,
+                    "correct": false
+                }
+            ]
+        },
+        {
+            "query": "What activities help organizations improve their incident handling capabilities?",
+            "expected_source": "08_Computer_Security_Incident_Handling.pdf",
+            "expected_page": 16,
+            "first_correct_rank": null,
+            "matches": [
+                {
+                    "rank": 1,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 14,
+                    "score": 0.7334720439944992,
+                    "correct": false
+                },
+                {
+                    "rank": 2,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 179,
+                    "score": 0.731724101356785,
+                    "correct": false
+                },
+                {
+                    "rank": 3,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 179,
+                    "score": 0.7155389000138499,
+                    "correct": false
+                },
+                {
+                    "rank": 4,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 13,
+                    "score": 0.6944570677259437,
+                    "correct": false
+                },
+                {
+                    "rank": 5,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 181,
+                    "score": 0.6767160386298037,
+                    "correct": false
+                },
+                {
+                    "rank": 6,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 12,
+                    "score": 0.6750718425748996,
+                    "correct": false
+                },
+                {
+                    "rank": 7,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 15,
+                    "score": 0.6747090531050286,
+                    "correct": false
+                },
+                {
+                    "rank": 8,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 27,
+                    "score": 0.67129405925211,
+                    "correct": false
+                },
+                {
+                    "rank": 9,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 48,
+                    "score": 0.6698882274206122,
+                    "correct": false
+                },
+                {
+                    "rank": 10,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 51,
+                    "score": 0.6641244881718174,
+                    "correct": false
+                },
+                {
+                    "rank": 11,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 14,
+                    "score": 0.6605847086951504,
+                    "correct": false
+                },
+                {
+                    "rank": 12,
+                    "source": "03_Security_Privacy_Controls.pdf",
+                    "page": 186,
+                    "score": 0.6595104907253129,
+                    "correct": false
+                },
+                {
+                    "rank": 13,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 31,
+                    "score": 0.6526436793977016,
+                    "correct": false
+                },
+                {
+                    "rank": 14,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 30,
+                    "score": 0.6522860028327134,
+                    "correct": false
+                },
+                {
+                    "rank": 15,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 30,
+                    "score": 0.6515054745140336,
+                    "correct": false
+                },
+                {
+                    "rank": 16,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 31,
+                    "score": 0.6514321462505933,
+                    "correct": false
+                },
+                {
+                    "rank": 17,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 9,
+                    "score": 0.6511306450601083,
+                    "correct": false
+                },
+                {
+                    "rank": 18,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 17,
+                    "score": 0.649897170747406,
+                    "correct": false
+                },
+                {
+                    "rank": 19,
+                    "source": "01_Incident_Response.pdf",
+                    "page": 39,
+                    "score": 0.6493908431005002,
+                    "correct": false
+                },
+                {
+                    "rank": 20,
+                    "source": "08_Computer_Security_Incident_Handling.pdf",
+                    "page": 54,
+                    "score": 0.6488835415893632,
+                    "correct": false
+                }
+            ]
+        }
+    ]
+}
